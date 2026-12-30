@@ -1,0 +1,16 @@
+{
+  "name": "keychain-ssh-keys",
+  "displayName": "Keychain SSH Keys",
+  "version": "0.5.0",
+  "description": "Keeps API keys in your computer's keychain and sends them to your SSH machines when you approve. You add keys on a keys screen, so Claude doesn't need to see the values.",
+  "author": {
+    "name": "kle1n19"
+  },
+  "keywords": [
+    "api keys",
+    "secrets",
+    "ssh",
+    "hugging face"
+  ],
+  "license": "MIT"
+}
