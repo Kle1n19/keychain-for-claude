@@ -4,6 +4,15 @@ Keeps API keys (Hugging Face, W&B, OpenAI and others) in your computer's keychai
 
 This plugin is an attempt to implement the Credentials section from Claude Science.
 
+## Install
+
+In Claude Code, run:
+
+```
+/plugin marketplace add Kle1n19/keychain-for-claude
+/plugin install keychain-ssh-keys@kle1n19-plugins
+```
+
 ## Use
 
 - Say "open my keys" to add a key, and "sync my machines" to update the machine list.

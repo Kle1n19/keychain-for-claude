@@ -1,0 +1,12 @@
+{
+  "name": "kle1n19-plugins",
+  "description": "Plugins by kle1n19",
+  "owner": { "name": "kle1n19" },
+  "plugins": [
+    {
+      "name": "keychain-ssh-keys",
+      "source": "./",
+      "description": "Keeps API keys in your keychain and sends them to your SSH machines when you approve."
+    }
+  ]
+}
